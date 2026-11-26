@@ -1,0 +1,1 @@
+{"month":"2025-07-01","cause":"MISSED","lines":[{"sales_order":"0000006145","item":"000010","sold_to":"USCU_L01","material_desc":"Y200 Bike","requested_ship_date":"2025-07-22","actual_ship_date":"2025-07-25","delay_days":3,"on_time":false,"in_full":true,"cause_label":"Logistics / carrier","late_cost_usd":2862.6}]}
